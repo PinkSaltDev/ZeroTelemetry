@@ -27,7 +27,6 @@ ZeroTelemetry adds the missing choice: off.
 - Adds **ZeroTelemetry Settings** to Minecraft's Options menu, to change the protection level and indicator, see recent activity and check for updates.
 - Shows what it has blocked, on your computer only.
 - Covers official launcher profiles you already have, ones you create later, and games from other launchers.
-- Installs only signed updates.
 
 ### What Minecraft would otherwise send
 
