@@ -116,7 +116,7 @@ ZeroTelemetry is a separate project that takes a different approach. Neither is 
 
 ## Creator
 
-ZeroTelemetry, a universal telemetry blocker and privacy tool for Minecraft, is created by [PinkSaltDev](https://github.com/PinkSaltDev).
+ZeroTelemetry, a universal telemetry blocker and privacy tool for Minecraft, is created by [PinkSaltDev](https://github.com/PinkSaltDev) (Me).
 
 ## Limits
 
