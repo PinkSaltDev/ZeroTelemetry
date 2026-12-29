@@ -16,9 +16,10 @@ public final class InstallerUi {
         String installed = Installer.installSuccessMessage(2);
         check(installed.contains("Minecraft launcher profiles configured: 2"),
                 "installation success message reports configured launcher profiles");
-        check(installed.contains("WHAT TO DO NEXT") && installed.contains("Fully quit Minecraft Launcher")
-                        && installed.contains("No computer restart is required"),
-                "installation message gives branded next-step instructions without a computer restart");
+        check(installed.contains("WHAT TO DO NEXT") && installed.contains("Fully quit Minecraft Launcher"),
+                "installation message gives branded next-step instructions");
+        check(!installed.toLowerCase().contains("computer") && !installed.toLowerCase().contains("sign out"),
+                "installation message never mentions restarting the computer or signing out");
         String noProfiles = Installer.installSuccessMessage(0);
         check(noProfiles.contains("No supported official Minecraft launcher profiles were found"),
                 "installation message explains when no official profiles were discovered");

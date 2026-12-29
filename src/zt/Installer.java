@@ -299,7 +299,7 @@ public final class Installer {
         hero.setMaximumSize(new Dimension(Integer.MAX_VALUE, 220));
         overviewPage.add(hero);
         overviewPage.add(Box.createVerticalStrut(17));
-        JPanel setupHeading = sectionTitle("How setup works", "Three quick steps. No computer restart is normally required.");
+        JPanel setupHeading = sectionTitle("How setup works", "Three quick steps.");
         fillWidth(setupHeading);
         setupHeading.setMaximumSize(new Dimension(Integer.MAX_VALUE, setupHeading.getPreferredSize().height));
         overviewPage.add(setupHeading);
@@ -584,6 +584,17 @@ public final class Installer {
         card.add(wrappedLabel(Log.file().getAbsolutePath(), 11, TEXT));
         card.add(Box.createVerticalStrut(13));
         card.add(wrappedLabel("Compatibility is validated per Minecraft version and loader. A working Java Agent does not automatically mean every game version, loader or renderer is supported.", 11, WARNING));
+        card.add(Box.createVerticalStrut(14));
+        JButton github = secondaryButton("GitHub");
+        github.setAlignmentX(java.awt.Component.LEFT_ALIGNMENT);
+        github.addActionListener(e -> {
+            try {
+                java.awt.Desktop.getDesktop().browse(java.net.URI.create(UiHooks.PROJECT_PAGE));
+            } catch (Exception failure) { // no browser available from Java, so give the address to copy
+                JOptionPane.showInputDialog(page, "Open this address in your browser:", UiHooks.PROJECT_PAGE);
+            }
+        });
+        card.add(github);
         page.add(card);
         return page;
     }
@@ -630,9 +641,7 @@ public final class Installer {
         b.append("WHAT TO DO NEXT\n");
         b.append("1. Fully quit Minecraft Launcher, including its system-tray process.\n");
         b.append("2. Open the launcher again.\n");
-        b.append("3. Start a compatible Minecraft Java Edition profile.\n\n");
-        b.append("No computer restart is required.");
-        if (os().startsWith("linux")) b.append(" On Linux, sign out and back in if your desktop session does not pick up the updated environment.");
+        b.append("3. Start a compatible Minecraft Java Edition profile.");
         return b.toString();
     }
 

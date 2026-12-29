@@ -14,7 +14,7 @@ import java.util.Base64;
  * matches the public key built into this copy.
  */
 final class Update {
-    static final String VERSION = "1.3.0";
+    static final String VERSION = "1.0.0";
     static final String VERSION_URL = "https://github.com/PinkSaltDev/ZeroTelemetry/releases/latest/download/version.txt";
     static final String JAR_URL = "https://github.com/PinkSaltDev/ZeroTelemetry/releases/latest/download/ZeroTelemetry.jar";
     static final String PUBLIC_KEY = "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAkvqSGeX+orn2MH+rTYeamOYnJR6XRx0nmkyx29Dl9T9jS0M4wTptCJLNdOLDys4NGzz/SqQcdf1vPnbhd8paJBj/K31f1vD7DTTmpU0zYOxH4o3GlLUaRdPfodxyGaD/e3z27TX3E0d5Qfz4IM6skfRAfBNFPA7DajZkBPZFY7mQoXsy49kOP09RixU3jB0/rqwNgSRxiDJNbbRIEJaesB2Pu85URgkF2wR4QUbJhNYqJ7UJ3EjBvGttncXAOWXI0XssOlYlVMpIYpjVh60celinzvEeXyy/ybulxnykuRM9//0uVLDAzuxEX4msdbCnS1LKbpqz1nKql4Gd6enyPoUokypMEts49rQnBcRGPYWP1AP7Z+P6sF5tx+O7fkAX2ZS+1ayiPwO4NuFxvheIvzOsm8hnIn7ZQXClwg8+TBp4po+N/TVZ4m7RKsj6GmsLPmqj7nwosJSsNklvG64io8AIzw9D8S48mFciEtFl5XlPmQwf1RN7Cswh239XbGELAgMBAAE=";

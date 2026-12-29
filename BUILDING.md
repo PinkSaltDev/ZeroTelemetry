@@ -43,7 +43,7 @@ Update links (permanent; they always point at the newest full release):
 
 1. Once only: `java -jar ZeroTelemetry.jar --keygen`. Keep `private.key` offline and backed up. Put the text of
    `public.key` into `PUBLIC_KEY` in `src/zt/Update.java`.
-2. Set `VERSION` in `Update.java` to a plain number such as `1.3.0` (no `-dev`) and build.
-3. Name the jar `ZeroTelemetry.jar`, then run `java -jar ZeroTelemetry.jar --sign ZeroTelemetry.jar 1.3.0 private.key`.
-4. On GitHub, publish a release tagged `v1.3.0` with `ZeroTelemetry.jar` and `version.txt` attached. Do not mark it
+2. Set `VERSION` in `Update.java` to a plain number such as `1.0.0` (no `-dev`) and build.
+3. Name the jar `ZeroTelemetry.jar`, then run `java -jar ZeroTelemetry.jar --sign ZeroTelemetry.jar 1.0.0 private.key`.
+4. On GitHub, publish a release tagged `v1.0.0` with `ZeroTelemetry.jar` and `version.txt` attached. Do not mark it
    as a pre-release, or the `latest` links will skip it.

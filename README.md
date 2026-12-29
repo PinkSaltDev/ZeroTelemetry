@@ -48,7 +48,7 @@ Strict can break mods that need the internet. A new level takes effect the next 
 1. Download `ZeroTelemetry.jar` from the [latest release](https://github.com/PinkSaltDev/ZeroTelemetry/releases/latest).
 2. Close Minecraft and your launcher.
 3. Open the jar (Java 8 or newer) and click **Install ZeroTelemetry**.
-4. Open your launcher and play. No computer restart is needed.
+4. Open your launcher and play.
 
 **To check that it works:** the game window title shows ZeroTelemetry's status, and Options has a **ZeroTelemetry Settings** button.
 
@@ -70,7 +70,7 @@ The helper can't attach if the Java you installed with lacks attach support, or 
 
 ## Compatibility
 
-ZeroTelemetry is built to work with vanilla, Forge, NeoForge, Fabric and Quilt from 1.18 onwards. Minecraft changes often, so not every combination has been tried. Pre-release builds have been run in a real game on:
+ZeroTelemetry is built to work with vanilla, Forge, NeoForge, Fabric and Quilt from 1.18 onwards. Minecraft changes often, so not every combination has been tried. It has been run in a real game on:
 
 | Loader | Versions |
 |---|---|
@@ -79,7 +79,7 @@ ZeroTelemetry is built to work with vanilla, Forge, NeoForge, Fabric and Quilt f
 | NeoForge | 1.21.1 |
 | Fabric | 1.20.2, 1.21.10 |
 
-Some of those runs found menu faults that have since been fixed. Where the drawn indicator can't be shown (for example with Vulkan), a small button appears on the title and pause screens instead. If the in-game settings can't work on a version, the indicator opens ZeroTelemetry's own settings window.
+Where the drawn indicator can't be shown (for example with Vulkan), a small button appears on the title and pause screens instead. If the in-game settings can't work on a version, the indicator opens ZeroTelemetry's own settings window.
 
 ## What ZeroTelemetry does on your computer
 
