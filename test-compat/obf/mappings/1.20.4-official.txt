@@ -1,0 +1,34 @@
+# test mapping
+net.minecraft.network.chat.Component -> wa:
+    1:2:net.minecraft.network.chat.Component literal(java.lang.String) -> k
+    1:2:java.lang.String getString() -> getString
+    1:2:java.lang.String getString(int) -> a
+net.minecraft.client.gui.Font -> wf:
+    1:2:int width(java.lang.String) -> p
+net.minecraft.client.gui.GuiGraphics -> wg:
+    1:2:void drawCenteredString(net.minecraft.client.gui.Font,java.lang.String,int,int,int) -> r
+net.minecraft.client.gui.components.AbstractWidget -> ww:
+    1:2:net.minecraft.network.chat.Component getMessage() -> s
+    1:2:int getX() -> t
+    1:2:int getY() -> u
+    1:2:int getWidth() -> v
+    1:2:int getHeight() -> x
+    1:2:void setX(int) -> y
+    1:2:void setY(int) -> z
+net.minecraft.client.gui.components.Button -> wb:
+net.minecraft.client.gui.screens.Screen -> qs:
+    int width -> c
+    int height -> d
+    net.minecraft.client.gui.Font font -> e
+    1:2:void init() -> f
+    1:2:void init(net.minecraft.client.Minecraft,int,int) -> g
+    1:2:java.lang.Object addRenderableWidget(java.lang.Object) -> h
+    1:2:java.util.List children() -> i
+    1:2:void render(net.minecraft.client.gui.GuiGraphics,int,int,float) -> l
+    1:2:void onClose() -> m
+    1:2:void repositionElements() -> n2
+net.minecraft.client.gui.screens.options.OptionsScreen -> qo:
+    1:2:void repositionElements() -> n2
+net.minecraft.client.Minecraft -> qm:
+    1:2:net.minecraft.client.Minecraft getInstance() -> n
+    1:2:void setScreen(net.minecraft.client.gui.screens.Screen) -> o

@@ -1,0 +1,40 @@
+tiny	2	0	official	intermediary
+c	ly	net/minecraft/class_8021
+	m	()I	t	method_6
+	m	()I	u	method_7
+	m	()I	v	method_8
+	m	()I	x	method_9
+c	zz	net/minecraft/class_9999
+	m	()I	t	method_900
+	m	()I	u	method_901
+	m	()I	v	method_902
+	m	()I	x	method_903
+c	wa	net/minecraft/class_2561
+	m	(Ljava/lang/String;)Lwa;	k	method_1
+	m	()Ljava/lang/String;	getString	method_2
+	m	(I)Ljava/lang/String;	a	method_99
+c	wf	net/minecraft/class_327
+	m	(Ljava/lang/String;)I	p	method_3
+c	wg	net/minecraft/class_332
+	m	(Lwf;Ljava/lang/String;III)V	r	method_4
+c	ww	net/minecraft/class_339
+	m	()Lwa;	s	method_5
+	m	(I)V	y	method_10
+	m	(I)V	z	method_11
+c	wb	net/minecraft/class_4185
+c	qs	net/minecraft/class_437
+	m	()V	f	method_12
+	m	(Lqm;II)V	g	method_13
+	m	(Ljava/lang/Object;)Ljava/lang/Object;	h	method_14
+	m	()Ljava/util/List;	i	method_15
+	m	(Lwg;IIF)V	l	method_16
+	m	()V	m	method_17
+	m	()V	n2	method_98
+	f	I	c	field_1
+	f	I	d	field_2
+	f	Lwf;	e	field_3
+c	qo	net/minecraft/class_429
+	m	()V	n2	method_98
+c	qm	net/minecraft/class_310
+	m	()Lqm;	n	method_18
+	m	(Lqs;)V	o	method_19
